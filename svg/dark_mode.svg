@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1018px" height="551px" viewBox="0 0 1018 551"
+     font-family="ConsolasFallback,Consolas,Menlo,monospace">
+<style>
+@font-face {
+  src: local('Consolas'), local('Consolas Bold');
+  font-family: 'ConsolasFallback';
+  font-display: swap;
+  size-adjust: 109%;
+}
+.key {fill: #F76E0A;}
+.value {fill: #a5d6ff;}
+.title {fill: #F76E0A; font-weight: bold;}
+.addColor {fill: #3fb950;}
+.delColor {fill: #f85149;}
+.cc {fill: #616e7f;}
+text, tspan {white-space: pre;}
+</style>
+<rect width="1018px" height="551px" fill="#161b22" rx="15"/>
+<text fill="#c9d1d9" font-size="11.51px" class="ascii">
+<tspan x="15" y="81.02">                     ....::::::::</tspan>
+<tspan x="15" y="93.80">                    :---=+++=+++=:::::...</tspan>
+<tspan x="15" y="106.58">              ....:-*##%%%%%%%@%%%###*++==: ..</tspan>
+<tspan x="15" y="119.36">               :-=*%%%@@@+==+##@@@@@@@%*==  ::</tspan>
+<tspan x="15" y="132.14">         ..::---*#@@@%%@%+**#%@@@@@@@+==---:</tspan>
+<tspan x="15" y="144.92">       .:-=*#%#=##%%%%%%#%%####%%%##+....-:</tspan>
+<tspan x="15" y="157.70">      .-=+*%#%*=**#@@@%@@%*=+:=*=:=- ....</tspan>
+<tspan x="15" y="170.48">      .. ..=:-===++*%@#@@@%=-:--:.:.....</tspan>
+<tspan x="15" y="183.26">     :--=++*@#+..-..*@@@@@@%*##%%%##- .</tspan>
+<tspan x="15" y="196.04">     :=+**-+@@+ :=..+%%%%@@@@@@@@@@@*==.</tspan>
+<tspan x="15" y="208.82">   .:-=++.-=+*====++*%%%%@*#%*#++@@@###-</tspan>
+<tspan x="15" y="221.60">   .::+*#%@#*=::--=+**##%@+**++-=@%@**#-:...::</tspan>
+<tspan x="15" y="234.38">  ..:--#*++-=+:.:::-++===#**=-+#@@@@#++.-**-+*=.      ..</tspan>
+<tspan x="15" y="247.16">  ..-+=-==*=---=--=----==+*=::=::-=*+==.*@#*#%%#*- :=-::.</tspan>
+<tspan x="15" y="259.94"> .-::-+=====+--=--====+=-*=   .      ==.=+*######+-##==:</tspan>
+<tspan x="15" y="272.72">  .:-:-===-==+++*+++=+=-*@#=:        ==::=*#########+=-.</tspan>
+<tspan x="15" y="285.50">   .:-=-==+*-*****+==*-**+=++=-::.   =+++++*#######*+--:.</tspan>
+<tspan x="15" y="298.28">  ...:=+=-++=*+**+***#**-====-=--::.....:-+********+===:.</tspan>
+<tspan x="15" y="311.06">  .:.:-==+===#%**++=-+++*#*#+=--:==.      -**++=====+=.</tspan>
+<tspan x="15" y="323.84">  ..:::.==--*#+**==::+*+++==:-+--::.        .-.:-+==:</tspan>
+<tspan x="15" y="336.62">  .--.---@#==*:**-+--*%*-=::+%+=:::...       ::..:-.</tspan>
+<tspan x="15" y="349.40">  .:-.:-=+:=-+-+*:::.::.:---===--=--:..       :-+:.</tspan>
+<tspan x="15" y="362.18">   .:..::--=:.-++:.:=+=----=+==++---..::.   .  .:</tspan>
+<tspan x="15" y="374.96">    ..:=:--=+%##@#=-=--##-====+=+=.  .:=:..::.</tspan>
+<tspan x="15" y="387.74">      .-=-:-+*=#@*==::=**=++===---:-:  ..</tspan>
+<tspan x="15" y="400.52">      .:--::=-+##******+--#%%+=+==--==</tspan>
+<tspan x="15" y="413.30">       ....:--=*##****#*+##%@#%@*====:</tspan>
+<tspan x="15" y="426.08">          .:-:-+##**#+=-*#%%#*+++*+:</tspan>
+<tspan x="15" y="438.86">             .:=++-=#+*===%%#*--:.</tspan>
+<tspan x="15" y="451.64">              .:---:=-+=--#%%#+=.</tspan>
+<tspan x="15" y="464.42">                .:.:::=-::++++::</tspan>
+<tspan x="15" y="477.20">                     .:..:---:</tspan>
+<tspan x="15" y="489.98">                          ....</tspan>
+</text>
+<text fill="#c9d1d9" font-size="16px">
+<tspan x="447" y="31"><tspan class="title">eric@nestlinker</tspan> -————————————————————————————————————————-</tspan>
+<tspan x="447" y="51"><tspan class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> </tspan><tspan class="cc">..............................................</tspan><tspan class="cc"> </tspan><tspan class="value">macOS</tspan></tspan>
+<tspan x="447" y="71"><tspan class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> </tspan><tspan class="cc">...............................</tspan><tspan class="cc"> </tspan><tspan class="value">Seoul, South Korea</tspan></tspan>
+<tspan x="447" y="91"><tspan class="cc">. </tspan><tspan class="key">Org</tspan>:<tspan class="cc"> </tspan><tspan class="cc">..................................</tspan><tspan class="cc"> </tspan><tspan class="value">Korea University</tspan></tspan>
+<tspan x="447" y="111"><tspan class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> </tspan><tspan class="cc">..................</tspan><tspan class="cc"> </tspan><tspan class="value">Founder @ NestLinker · AI Eng</tspan></tspan>
+<tspan x="447" y="131"><tspan class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> </tspan><tspan class="cc">.......................</tspan><tspan class="cc"> </tspan><tspan class="value">Antigravity, Cursor, VSCode</tspan></tspan>
+<tspan x="447" y="151"><tspan class="cc">.</tspan></tspan>
+<tspan x="447" y="171"><tspan class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Programming</tspan>:<tspan class="cc"> </tspan><tspan class="cc">...</tspan><tspan class="cc"> </tspan><tspan class="value">TypeScript, Python, JS, Swift</tspan></tspan>
+<tspan x="447" y="191"><tspan class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Computer</tspan>:<tspan class="cc"> </tspan><tspan class="cc">......</tspan><tspan class="cc"> </tspan><tspan class="value">HTML, CSS, SQL, JSON, GraphQL</tspan></tspan>
+<tspan x="447" y="211"><tspan class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Real</tspan>:<tspan class="cc"> </tspan><tspan class="cc">...............</tspan><tspan class="cc"> </tspan><tspan class="value">Chinese, English, Korean</tspan></tspan>
+<tspan x="447" y="231"><tspan class="cc">.</tspan></tspan>
+<tspan x="447" y="251"><tspan class="cc">. </tspan><tspan class="key">Focus</tspan>.<tspan class="key">AI</tspan>:<tspan class="cc"> </tspan><tspan class="cc">..............</tspan><tspan class="cc"> </tspan><tspan class="value">A2A Protocol, Agents, x402, MCP</tspan></tspan>
+<tspan x="447" y="271"><tspan class="cc">. </tspan><tspan class="key">Focus</tspan>.<tspan class="key">Web</tspan>:<tspan class="cc"> </tspan><tspan class="cc">................</tspan><tspan class="cc"> </tspan><tspan class="value">Next.js, Node.js, Full-Stack</tspan></tspan>
+<tspan x="447" y="291"><tspan class="cc">. </tspan><tspan class="key">OpenSource</tspan>:<tspan class="cc"> </tspan><tspan class="cc">..............</tspan><tspan class="cc"> </tspan><tspan class="value">a2aproject/a2a-js Contributor</tspan></tspan>
+<tspan x="447" y="311"><tspan class="cc">.</tspan></tspan>
+<tspan x="447" y="331">- Contact -——————————————————————————————————————————————-</tspan>
+<tspan x="447" y="351"><tspan class="cc">. </tspan><tspan class="key">Email</tspan>:<tspan class="cc"> </tspan><tspan class="cc">............................</tspan><tspan class="cc"> </tspan><tspan class="value">sunruize93@gmail.com</tspan></tspan>
+<tspan x="447" y="371"><tspan class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> </tspan><tspan class="cc">..........................</tspan><tspan class="cc"> </tspan><tspan class="value">ruize-sun-43b800397</tspan></tspan>
+<tspan x="447" y="391"><tspan class="cc">. </tspan><tspan class="key">Website</tspan>:<tspan class="cc"> </tspan><tspan class="cc">................................</tspan><tspan class="cc"> </tspan><tspan class="value">nestlinker.com</tspan></tspan>
+<tspan x="447" y="411"><tspan class="cc">.</tspan></tspan>
+<tspan x="447" y="431">- GitHub Stats -—————————————————————————————————————————-</tspan>
+<tspan x="447" y="451"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> </tspan><tspan class="cc">.....</tspan><tspan class="cc"> </tspan><tspan class="value">24</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="value">9</tspan>} | <tspan class="key">Stars</tspan>:<tspan class="cc"> </tspan><tspan class="cc">..........</tspan><tspan class="cc"> </tspan><tspan class="value">839</tspan></tspan>
+<tspan x="447" y="471"><tspan class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> </tspan><tspan class="cc">.................</tspan><tspan class="cc"> </tspan><tspan class="value">7,078</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc"> </tspan><tspan class="cc">........</tspan><tspan class="cc"> </tspan><tspan class="value">7</tspan></tspan>
+<tspan x="447" y="491"><tspan class="cc">. </tspan><tspan class="key">Lines of Code</tspan>:<tspan class="cc"> </tspan><tspan class="cc">.........</tspan><tspan class="cc"> </tspan><tspan class="value">415,189</tspan> ( <tspan class="addColor">447,527</tspan><tspan class="addColor">++</tspan>, <tspan class="delColor">32,338</tspan><tspan class="delColor">--</tspan> )</tspan>
+<tspan x="447" y="531"><tspan class="key">&gt; </tspan><tspan class="value">█<animate attributeName="opacity" values="1;0" dur="1.06s" calcMode="discrete" repeatCount="indefinite"/></tspan></tspan>
+</text>
+</svg>
