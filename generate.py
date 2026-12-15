@@ -11,7 +11,7 @@ import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 
-GITHUB_USERNAME = "sunruize93-cmyk"
+GITHUB_USERNAME = "Eric-s-dev"
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "")
 OUTPUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "svg")
 
