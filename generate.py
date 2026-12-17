@@ -142,31 +142,6 @@ def fetch_data():
     if search_issues:
         total_issues = search_issues.get("total_count", 0)
 
-    # ── Open Source Showcase (live stars + merged PR counts) ──
-    SHOWCASE_PROJECTS = [
-        {"repo": "x402-foundation/x402", "label": "x402-foundation/x402", "role": "Contributor", "prs": 7, "fallback_stars": 6874},
-        {"repo": "a2aproject/a2a-js", "label": "a2aproject/a2a-js", "role": "Contributor", "prs": 5, "fallback_stars": 665},
-        {"repo": f"{GITHUB_USERNAME}/korea-univ-course-bot", "label": "korea-univ-course-bot", "role": "Creator · Python", "prs": 0, "fallback_stars": 123},
-        {"repo": f"{GITHUB_USERNAME}/dsh-benign-exit", "label": "dsh-benign-exit", "role": "Creator · JS", "prs": 0, "fallback_stars": 43},
-        {"repo": f"{GITHUB_USERNAME}/x402-execution-lab", "label": "x402-execution-lab", "role": "Creator · TS", "prs": 0, "fallback_stars": 2},
-    ]
-    showcase = []
-    for p in SHOWCASE_PROJECTS:
-        info = gh_api(f"repos/{p['repo']}")
-        stars = info.get("stargazers_count", p["fallback_stars"]) if (info and "stargazers_count" in info) else p["fallback_stars"]
-        role_text = p["role"]
-        if p["prs"] > 0:
-            pr_search = gh_api(f"search/issues?q=author:{GITHUB_USERNAME}+repo:{p['repo']}+type:pr+is:merged&per_page=1")
-            pr_cnt = pr_search.get("total_count", p["prs"]) if (pr_search and "total_count" in pr_search) else p["prs"]
-            pr_cnt = max(pr_cnt, p["prs"])
-            role_text = f"Contributor · {pr_cnt} PRs"
-        showcase.append({
-            "label": p["label"],
-            "role": role_text,
-            "stars": stars,
-            "is_contrib": p["prs"] > 0,
-        })
-
     data = {
         "name": user.get("name") or GITHUB_USERNAME,
         "repos_count": len(repos) + len(CONTRIBUTED_REPOS),
@@ -175,7 +150,6 @@ def fetch_data():
         "total_commits": total_commits,
         "total_prs": total_prs,
         "total_issues": total_issues,
-        "showcase": showcase,
     }
 
     print(f"  ✅ {data['name']} | {data['total_commits']} commits | {data['total_stars']} stars | {data['repos_count']} repos")
@@ -373,101 +347,6 @@ def gen_stats_card(data):
 </svg>'''
 
 
-def _fmt_stars(n: int) -> str:
-    if n >= 1000:
-        return f"{n / 1000:.1f}k"
-    return str(n)
-
-
-def gen_open_source_card(data):
-    """Generate a matching 495x195 Open Source & Contributions card with smooth entrance animations."""
-    showcase = data.get("showcase", [])
-
-    repo_icon = '<path fill="#3872e0" d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1V9h-8c-.356 0-.694.074-1 .208V2.5a1 1 0 011-1h8zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/>'
-    pr_icon = '<path fill="#3872e0" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>'
-    star_icon = '<path fill="#f5a623" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25z"/>'
-
-    rows_svg = []
-    for i, item in enumerate(showcase[:5]):
-        y_icon = 50 + i * 25
-        y_text = 63 + i * 25
-        delay = 150 + i * 130
-        icon_path = pr_icon if item["is_contrib"] else repo_icon
-        stars_str = _fmt_stars(item["stars"])
-        rows_svg.append(f'''  <g class="stagger" style="animation-delay: {delay}ms">
-    <svg x="25" y="{y_icon}" viewBox="0 0 16 16" width="15" height="15">{icon_path}</svg>
-    <text x="48" y="{y_text}" class="repo">{item["label"]}</text>
-    <text x="255" y="{y_text}" class="meta">{item["role"]}</text>
-    <svg x="412" y="{y_icon + 1}" viewBox="0 0 16 16" width="13" height="13">{star_icon}</svg>
-    <text x="470" y="{y_text}" text-anchor="end" class="stars">{stars_str}</text>
-  </g>''')
-
-    rows_block = "\n".join(rows_svg)
-
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195">
-  <style>
-    .title {{
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-      font-size: 18px;
-      font-weight: bold;
-      fill: #2f80ed;
-      opacity: 0;
-      animation: fadeIn 0.45s ease-out forwards;
-    }}
-    .repo {{
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-      font-size: 13.5px;
-      font-weight: 600;
-      fill: #333333;
-    }}
-    .meta {{
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-      font-size: 12.5px;
-      font-weight: 500;
-      fill: #666666;
-    }}
-    .stars {{
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-      font-size: 13px;
-      font-weight: 700;
-      fill: #333333;
-    }}
-    .stagger {{
-      opacity: 0;
-      animation: slideFadeIn 0.38s ease-out forwards;
-    }}
-
-    @keyframes fadeIn {{
-      from {{ opacity: 0; }}
-      to {{ opacity: 1; }}
-    }}
-    @keyframes slideFadeIn {{
-      from {{
-        opacity: 0;
-        transform: translateY(6px);
-      }}
-      to {{
-        opacity: 1;
-        transform: translateY(0);
-      }}
-    }}
-
-    @media (prefers-reduced-motion: reduce) {{
-      .title, .stagger {{
-        animation: none;
-        opacity: 1;
-        transform: none;
-      }}
-    }}
-  </style>
-  <rect x="0.5" y="0.5" width="494" height="194" rx="5" fill="#fffefe" stroke="#e4e2e2" stroke-width="1"/>
-
-  <text x="25" y="35" class="title">Open Source &amp; Contributions</text>
-
-{rows_block}
-</svg>'''
-
-
 # ─────────────────────────────────────────────
 #  Main
 # ─────────────────────────────────────────────
@@ -478,7 +357,6 @@ def main():
 
     cards = {
         "github-stats.svg": gen_stats_card(data),
-        "open-source.svg": gen_open_source_card(data),
     }
 
     for fname, svg in cards.items():
